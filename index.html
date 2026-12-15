@@ -31,37 +31,6 @@
           <a class="btn ghost" href="#builds">See my open-source work</a>
         </div>
         <p class="avail">Available for contract, part-time and full-time roles. Remote worldwide, with flexible overlap for the Americas, EU/UK, Middle East and APAC.</p>
-        <div class="flow" role="img" aria-label="Pipeline diagram: unstructured web data goes through a retry-safe queue, a self-hosted LLM, and Pydantic validation to become structured records. Processing time dropped from 4 to 7 minutes to 15 to 45 seconds per job.">
-          <div class="flow-row" aria-hidden="true">
-            <div class="node">
-              <b>Scrape</b>
-              <span>Playwright, Airflow</span>
-            </div>
-            <div class="link"></div>
-            <div class="node">
-              <b>Queue</b>
-              <span>Postgres SKIP LOCKED</span>
-            </div>
-            <div class="link"></div>
-            <div class="node">
-              <b>Extract</b>
-              <span>Qwen3 via Ollama</span>
-            </div>
-            <div class="link"></div>
-            <div class="node">
-              <b>Validate</b>
-              <span>Pydantic JSON schema</span>
-            </div>
-            <div class="link"></div>
-            <div class="node out">
-              <b>Record</b>
-              <span>Clean, structured data</span>
-            </div>
-          </div>
-          <p class="flow-note">My lead-management proof of concept: <strong>15–45 s per job</strong>
-            <span>down from <s>4–7 min</s>, on a CPU-only, 6 GB self-hosted model. </span>
-          </p>
-        </div>
       </header>
       <section id="skills">
         <h2>Skills</h2>
@@ -122,6 +91,37 @@
               <li>Self-hosted Qwen3:4B on Ollama with Pydantic validation, cutting processing from 4–7 minutes to 15–45 seconds per job.</li>
               <li>Resume-to-job skill scoring, invented-metric checks and a Django review UI with a rate-capped SMTP queue.</li>
             </ul>
+            <div class="flow" role="img" aria-label="Pipeline diagram: unstructured web data goes through a retry-safe queue, a self-hosted LLM, and Pydantic validation to become structured records. Processing time dropped from 4 to 7 minutes to 15 to 45 seconds per job.">
+              <div class="flow-row" aria-hidden="true">
+                <div class="node">
+                  <b>Scrape</b>
+                  <span>Playwright, Airflow</span>
+                </div>
+                <div class="link"></div>
+                <div class="node">
+                  <b>Queue</b>
+                  <span>Postgres SKIP LOCKED</span>
+                </div>
+                <div class="link"></div>
+                <div class="node">
+                  <b>Extract</b>
+                  <span>Qwen3 via Ollama</span>
+                </div>
+                <div class="link"></div>
+                <div class="node">
+                  <b>Validate</b>
+                  <span>Pydantic JSON schema</span>
+                </div>
+                <div class="link"></div>
+                <div class="node out">
+                  <b>Record</b>
+                  <span>Clean, structured data</span>
+                </div>
+              </div>
+              <p class="flow-note">My lead-management proof of concept: <strong>15–45 s per job</strong>
+                <span>down from <s>4–7 min</s>, on a CPU-only, 6 GB self-hosted model. </span>
+              </p>
+            </div>
             <a href="https://gitlab.com/series-2026-mid/v1_lead-management">View code on GitLab</a>
           </article>
           <article class="build">
