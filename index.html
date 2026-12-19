@@ -20,6 +20,7 @@
         <a href="#earlier">Earlier work</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
+        <a class="nav-resume" href="./Global_Contractor_Some_Nath_Kundu.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </nav>
       <header class="hero" id="top">
         <h1>Some Nath Kundu</h1>
@@ -37,7 +38,7 @@
         <div class="skills">
           <div>
             <h3>Languages</h3>
-            <p>Python (primary), JavaScript/TypeScript, SQL, PHP, Node.js, English (production-ready)</p>
+            <p>Python (primary), JavaScript/TypeScript, SQL, PHP, Node, Go, English (production-ready)</p>
           </div>
           <div>
             <h3>Backend and APIs</h3>
@@ -72,8 +73,8 @@
             <p>ERP, CRM, SaaS, e-commerce, B2B marketplaces, IoT, pharma, Healthcare (HL7, DICOM, PACS), inventory, insurance, logistics</p>
           </div>
           <div>
-            <h3>PHP and Node ecosystems</h3>
-            <p>Laravel, Symfony, CodeIgniter, CakePHP, Laminas, Doctrine and Eloquent ORMs, Express, NestJS, Socket.IO</p>
+            <h3>PHP and Node and go ecosystems</h3>
+            <p>Laravel, Symfony, CodeIgniter, CakePHP, Zend, Laminas, Doctrine and Eloquent ORMs, Express, NestJS, Socket.IO, gin</p>
           </div>
           <div>
             <h3>Integrations</h3>
@@ -143,16 +144,16 @@
             <a href="https://gitlab.com/series-2026-mid/pyspark-postgres-minio-lab/-/blob/master/src/us_accidents_etl.py">View code on GitLab</a>
           </article>
         </div>
-        <p class="sub">More repositories are in my GitLab groups: <a href="https://gitlab.com/series-2026-mid">series-2026-mid</a>, <a href="https://gitlab.com/job-portal-micro-service">job-portal-micro-service</a>, and <a href="https://gitlab.com/webdevsom">my GitLab profile</a>. </p>
+        <p class="sub">More repositories are in my GitLab groups: <a href="https://gitlab.com/series-2026-mid">series-2026-mid</a>, <a href="https://gitlab.com/job-portal-micro-service">job-portal-micro-service</a>, <a href="https://gitlab.com/misc.system.design">misc & system-design</a>, and <a href="https://gitlab.com/webdevsom">my GitLab profile</a>. </p>
       </section>
       <section id="projects">
         <h2>Client project highlights</h2>
         <div class="proj">
           <article>
             <h3>E-commerce platform modernization</h3>
-            <p>Migrated a CakePHP monolith to a Vue and FastAPI storefront with a Django admin. Added Kafka order events, Celery/Airflow jobs, Redis caching, vendor-feed ETL and multi-gateway payments.</p>
-            <p class="stack">Vue.js, FastAPI, Django, Kafka, Celery, Airflow, Redis, PostgreSQL, S3</p>
-          </article>
+            <p>Migrated a CakePHP monolith to a Vue + Service-Split Backend Backend-focused engineer and team lead (3 of a 15-person team), working under the architect on an incremental CakePHP-to-Vue migration, with occasional Vue/UI work. Delivered the Laravel admin, Node and Python services, and core Python workers linked by gRPC, with Kafka order events, Celery/Airflow jobs, Redis caching, PostgreSQL read replicas and PgBouncer pooling, so nodes could scale for Black Friday-level traffic. Built five vendor ingestion paths (portal import, webhooks, Kafka topics, API pulls, DB sync) for products, categories, pricing and inventory, plus multi-gateway payments, Unbxd and other third-party analytics for behavior logs, personalized home-feed generation and Twilio email notifications.</p>
+            <p class="stack">Vue.js, Laravel, NestJS, Python, gRPC, Kafka, Celery, Airflow, Redis, PostgreSQL + PgBouncer, S3</p>
+        </article>
           <article>
             <h3>Healthcare ERP and data platform</h3>
             <p>Django SaaS ERP with FastAPI services, Kafka events and Glue/PySpark ETL, plus HL7 sync of patient, appointment and clinical data.</p>

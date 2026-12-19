@@ -37,6 +37,8 @@ nav{
 nav a{color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--ink)}
 nav .brand{color:var(--ink);font-family:var(--display);font-weight:800;margin-right:auto}
+nav .nav-resume{color:var(--accent);border:1.5px solid var(--accent);border-radius:6px;padding:.1rem .6rem}
+nav .nav-resume:hover{color:var(--accent-ink);background:var(--accent)}
 
 /* hero */
 .hero{padding:3rem 0 3.5rem;border-top:0}
