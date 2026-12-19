@@ -139,76 +139,224 @@
             <a href="https://gitlab.com/series-2026-mid/courier-erp">View code on GitLab</a>
           </article>
           <article class="build">
+            <h3>gRPC service-split reference build</h3>
+            <ul>
+              <li>A runnable demo of a Vue frontend calling a gRPC layer, which fronts a Python core service that pulls records from the database and returns JSON.</li>
+              <li>Shows the service-split pattern in miniature, with a clean boundary between UI, transport and core logic.</li>
+            </ul>
+            <p class="stack">Vue, gRPC, FastAPI, Python, SQLite</p>
+            <a href="https://gitlab.com/misc.system.design/grpc_fastapi_vue_sqlite">View code on GitLab</a>
+          </article>
+          <article class="build">
             <h3>PySpark, Postgres and MinIO lab</h3>
             <p>A Dockerized ETL lab (PySpark 3.5, PostgreSQL 16, MinIO, JupyterLab) for tuning large CSV-to-Postgres ingestion on the US Accidents dataset.</p>
             <a href="https://gitlab.com/series-2026-mid/pyspark-postgres-minio-lab/-/blob/master/src/us_accidents_etl.py">View code on GitLab</a>
           </article>
         </div>
         <p class="sub">More repositories are in my GitLab groups: <a href="https://gitlab.com/series-2026-mid">series-2026-mid</a>, <a href="https://gitlab.com/job-portal-micro-service">job-portal-micro-service</a>, <a href="https://gitlab.com/misc.system.design">misc & system-design</a>, and <a href="https://gitlab.com/webdevsom">my GitLab profile</a>. </p>
+        <p class="sub">More repositories are in my GitLab groups:
+          <a href="https://gitlab.com/series-2026-mid">series-2026-mid</a>,
+          <a href="https://gitlab.com/job-portal-micro-service">job-portal-micro-service</a>,
+          <a href="https://gitlab.com/misc.system.design">misc &amp; system-design</a> (reference demos and experiments), and
+          <a href="https://gitlab.com/webdevsom">my GitLab profile</a>.</p>
       </section>
+
+
       <section id="projects">
         <h2>Client project highlights</h2>
         <div class="proj">
           <article>
             <h3>E-commerce platform modernization</h3>
-            <p>Migrated a CakePHP monolith to a Vue + Service-Split Backend Backend-focused engineer and team lead (3 of a 15-person team), working under the architect on an incremental CakePHP-to-Vue migration, with occasional Vue/UI work. Delivered the Laravel admin, Node and Python services, and core Python workers linked by gRPC, with Kafka order events, Celery/Airflow jobs, Redis caching, PostgreSQL read replicas and PgBouncer pooling, so nodes could scale for Black Friday-level traffic. Built five vendor ingestion paths (portal import, webhooks, Kafka topics, API pulls, DB sync) for products, categories, pricing and inventory, plus multi-gateway payments, Unbxd and other third-party analytics for behavior logs, personalized home-feed generation and Twilio email notifications.</p>
+            <p>Backend lead on an incremental CakePHP-to-Vue migration, splitting the monolith into a Laravel admin plus Node and Python services linked by gRPC, built to scale for Black Friday-level traffic.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Role:</b> backend-focused engineer and team lead (3 of a 15-person team), working under the architect, with occasional Vue/UI work.</li>
+                <li><b>Architecture:</b> Laravel admin, Node and Python services, and core Python workers linked by gRPC, with Kafka order events, Celery/Airflow jobs and Redis caching.</li>
+                <li><b>Scale:</b> PostgreSQL read replicas and PgBouncer pooling so nodes could scale out.</li>
+                <li><b>Ingestion:</b> five vendor paths (portal import, webhooks, Kafka topics, API pulls, DB sync) for products, categories, pricing and inventory.</li>
+                <li><b>Integrations:</b> multi-gateway payments, Unbxd and other third-party analytics for behavior logs, personalized home-feed generation and Twilio email notifications.</li>
+              </ul>
+            </details>
             <p class="stack">Vue.js, Laravel, NestJS, Python, gRPC, Kafka, Celery, Airflow, Redis, PostgreSQL + PgBouncer, S3</p>
-        </article>
+          </article>
+
           <article>
             <h3>Healthcare ERP and data platform</h3>
             <p>Django SaaS ERP with FastAPI services, Kafka events and Glue/PySpark ETL, plus HL7 sync of patient, appointment and clinical data.</p>
             <p class="stack">Django, FastAPI, Kafka, AWS Glue, PySpark, PostgreSQL, MongoDB</p>
           </article>
+
           <article>
             <h3>Medical imaging (PACS) platform</h3>
-            <p>Upload, storage and search for MRI, CT and ultrasound scans, with HL7 patient sync, encryption, audit logs and role-based access.</p>
+            <p>A healthcare imaging subsystem for automated ingestion, storage, retrieval and management of DICOM scans (MRI, CT, ultrasound, radiology), with HL7 patient sync and compliance-grade security.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Imaging services:</b> image processing, resolution optimization, resizing, metadata extraction and visualization enhancements to make diagnostic images easier to access.</li>
+                <li><b>Integration:</b> PACS storage integration and HL7-based patient synchronization between healthcare applications.</li>
+                <li><b>Security:</b> encryption, access controls, audit logging and role-based permissions to meet healthcare security standards.</li>
+                <li><b>Clinician interface:</b> image viewing, annotations, case notes and historical study retrieval.</li>
+                <li><b>Collaboration:</b> worked closely with radiology teams and healthcare clients to streamline imaging workflows.</li>
+              </ul>
+            </details>
             <p class="stack">Django, DICOM, HL7, OpenCV, PostgreSQL, MongoDB, S3</p>
           </article>
+
           <article>
             <h3>Healthcare professional network</h3>
-            <p>A multi-tenant, LinkedIn-style SaaS with roles, subscriptions, live chat and background jobs. I led the team and worked directly with the client.</p>
+            <p>A multi-tenant, LinkedIn-style SaaS and practice-management platform for doctors, clinics, providers and patients. I architected it, led the team and worked directly with the client through to production releases.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Core features:</b> role-based access control, diagnosis workflows, appointment management and admin portals.</li>
+                <li><b>Networking:</b> social feeds, connection management, messaging, notifications and community engagement.</li>
+                <li><b>Real time:</b> live chat and real-time communication, plus asynchronous jobs for notifications, workflow automation and healthcare data synchronization.</li>
+                <li><b>Multi-tenancy:</b> tenant isolation, subscription management and scalable deployment of many organizations from one shared codebase.</li>
+                <li><b>Leadership:</b> solution architecture, code reviews, requirement gathering, planning and release management.</li>
+              </ul>
+            </details>
             <p class="stack">FastAPI, Vue.js 3, Redis, Celery, Kafka, Docker, AWS</p>
           </article>
+
           <article>
             <h3>ISOMETRICES: quality management SaaS</h3>
-            <p>ISO 9000/20000 quality and corrective-action workflows with multi-level approvals and audit trails. Glue, Lambda and S3 ETL feeds Kibana and D3.js dashboards.</p>
+            <p>A document-based CAPA and quality-management SaaS aligned with ISO 9000/20000, with configurable multi-level approvals, full audit trails and an ETL-to-dashboard pipeline. I led the team and handled client communication.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Workflows:</b> issue management, corrections, corrective and preventive actions (CAPA), root-cause analysis and change management, with configurable approval chains (analyzer, reviewer, performer, manager, approver) and automated task creation, assignment, escalation and tracking.</li>
+                <li><b>Document control:</b> versioning, review, approval, publishing and change control, with complete audit trails and compliance records.</li>
+                <li><b>Methods and modules:</b> Root Cause Analysis, 4W-1H, benefit analysis, risk assessment, internal and external audits, risk management, employee logbooks, fit-test validation and compliance monitoring.</li>
+                <li><b>Reporting:</b> interactive dashboards, graphical reports, task calendars, workflow analytics and progress tracking, backed by large-scale background processing.</li>
+                <li><b>Data pipeline:</b> ETL of CSV/XML/JSON files with Glue, Lambda and S3 feeding Kibana dashboards, plus D3.js visualizations in the onboarding app.</li>
+                <li><b>Engineering:</b> standard-library APIs in Django and Flask microservices, and scripted product-demo environments.</li>
+              </ul>
+            </details>
             <p class="stack">Django, Flask, PostgreSQL, Redis, AWS Glue, Lambda, ELK, D3.js</p>
           </article>
+
           <article>
             <h3>Pharmacy inventory system</h3>
-            <p>High-volume inventory for online medicine delivery and retail: batch stock, expiry tracking, transfers, multi-store sync, mobile REST APIs and scheduled stock-sync jobs.</p>
+            <p>A high-volume inventory platform for online medicine delivery and retail pharmacy, covering batch-wise stock, expiry monitoring and multi-location operations. I contributed to a legacy production system through enhancement, maintenance and performance work.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Inventory lifecycle:</b> medicine master data, batch-wise stock tracking, stock transfers, purchase and sales reconciliation, supplier management and inventory audits.</li>
+                <li><b>Expiry and replenishment:</b> expiry monitoring, stock allocation, order-fulfillment support and replenishment planning across operational locations.</li>
+                <li><b>APIs and automation:</b> REST APIs consumed by mobile apps, plus scheduled jobs for inventory synchronization, reporting and stock maintenance.</li>
+                <li><b>Production work:</b> bug fixing, database optimization and performance improvements on a high-volume live system.</li>
+              </ul>
+            </details>
             <p class="stack">PHP, CodeIgniter, MySQL, socket.io, REST APIs</p>
           </article>
+
           <article>
             <h3>Job portal</h3>
-            <p>Boolean search, recruiter and candidate portals, a resume builder and subscriptions, with scraping, ETL and Celery email alerts.</p>
+            <p>A scalable job portal with advanced Boolean search, recruiter and candidate portals, a resume builder and subscriptions. I led architecture, client communication, full-stack development and production support.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Search:</b> Boolean job and candidate search with exact-phrase matching, AND/OR operators and nested conditions.</li>
+                <li><b>Product features:</b> dynamic resume builder, recruiter and candidate portals, blogging, reporting and subscription management.</li>
+                <li><b>Automation:</b> newsletters and email alerts through Celery background workers and scheduled jobs, plus scraping and ETL in Python.</li>
+                <li><b>Architecture:</b> a PHP Laminas backend with a GraphQL API and a Vue frontend, supported by Python services for scraping, ETL and background work.</li>
+                <li><b>Delivery:</b> third-party integrations, Docker-based deployment and ongoing production support.</li>
+              </ul>
+            </details>
             <p class="stack">PHP Laminas, Python, Celery, GraphQL, Vue, Docker</p>
           </article>
+
           <article>
             <h3>Wildlife species identification</h3>
             <p>OpenCV image matching to identify individual animals, with location tracking, role-based access and nearby alerts.</p>
             <p class="stack">Django, OpenCV, NumPy, PostgreSQL</p>
           </article>
+
           <article>
             <h3>Food ordering platform</h3>
-            <p>Real-time order updates and notifications through AWS SQS and Lambda, with live driver tracking over socket.io.</p>
+            <p>The backend messaging layer of a food ordering and delivery platform, handling order lifecycle events, customer notifications and live driver tracking at high order volume.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Event-driven messaging:</b> AWS SQS and Lambda services for order status updates, customer notifications and operational alerts across the whole ordering process.</li>
+                <li><b>Live tracking:</b> backend services behind map-based driver tracking and delivery monitoring, using socket.io for real-time location updates and status synchronization.</li>
+                <li><b>Scale:</b> background processing and messaging workflows built to support high-volume order operations.</li>
+                <li><b>Delivery:</b> Node.js and Express services backed by MySQL.</li>
+              </ul>
+            </details>
             <p class="stack">Node.js, Express, MySQL, socket.io, AWS, ELK</p>
           </article>
+
           <article>
             <h3>Pilgrimage planning platform</h3>
             <p>Registration, trip planning and booking with an admin portal, mobile APIs, live updates and WhatsApp alerts.</p>
             <p class="stack">Laravel/Laminas, GraphQL, PostgreSQL, Celery, AWS, Docker</p>
           </article>
+
           <article>
             <h3>IoT and game APIs</h3>
-            <p>Node.js APIs for Android and IoT devices, live game leaderboards and an admin portal.</p>
+            <p>Node.js backends for Android apps and IoT devices, with live game leaderboards updated in real time and an admin portal to manage the platform.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>APIs:</b> REST APIs in Node.js and Express serving Android clients and IoT devices.</li>
+                <li><b>Real time:</b> live leaderboards and status updates pushed to clients over socket.io.</li>
+                <li><b>Data:</b> MySQL for persistent records, with Redis for fast-changing state.</li>
+                <li><b>Admin:</b> an admin portal for managing the platform.</li>
+              </ul>
+            </details>
             <p class="stack">Node.js, Express, socket.io, MySQL, Redis</p>
           </article>
+
           <article>
             <h3>E-commerce and inventory platform</h3>
-            <p>Online store and inventory system with search, offers, vendor and stock management, and multi-branch sync. I led the design and client work.</p>
+            <p>An end-to-end online store and inventory system for a premium footwear retailer, covering catalog, search, offers, vendors and multi-branch stock. I led system design, database architecture and client communication, and supported it in production.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Storefront:</b> responsive customer-facing pages with product browsing, attribute-based filtering and product zoom.</li>
+                <li><b>Catalog and offers:</b> product catalog management, advanced search and promotional offers.</li>
+                <li><b>Inventory:</b> vendor and supplier management, stock control, purchase and sales tracking, and branch-wise inventory synchronization.</li>
+                <li><b>Admin and CMS:</b> dashboards with role-based access, analytics, audit logs, workflow automation and business reporting.</li>
+                <li><b>Performance:</b> database design and tuning for responsiveness and operational efficiency.</li>
+                <li><b>More CodeIgniter stores:</b> I also built two further online stores on this framework.</li>
+              </ul>
+            </details>
             <p class="stack">CodeIgniter, Doctrine, AngularJS, AWS S3/EC2/RDS/SQS/SNS</p>
           </article>
+
+          <article>
+            <h3>B2B marketplace for industrial goods and chemicals</h3>
+            <p>A multi-vendor B2B marketplace selling industrial goods and chemicals, with a seller portal and a content-managed admin covering catalog search, promotions, courier tracking and customer messaging.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Catalog:</b> categories, sub-categories, brands and manufacturers, products and similar-product suggestions, with attribute-based search filters.</li>
+                <li><b>Promotions:</b> offers, discounts and coupons.</li>
+                <li><b>Seller portal:</b> a dedicated portal for B2B sellers to manage their listings.</li>
+                <li><b>Operations:</b> courier integration for tracking and delivery, SMS gateway integration, reporting and activity logs.</li>
+                <li><b>Content and engagement:</b> inline blog editing, menu management, newsletters, an admin mail inbox with replies and direct posting to Facebook.</li>
+              </ul>
+            </details>
+            <p class="stack">Laravel, AngularJS, MySQL</p>
+          </article>
+
+          <article>
+            <h3>Fitness products store with facility portal</h3>
+            <p>An e-commerce store for gym and fitness products, extended with a facility portal and an admin panel for reporting and payments.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Catalog:</b> categories, sub-categories and an advanced attribute-search filter.</li>
+                <li><b>Facility portal:</b> a separate area for gym and facility partners.</li>
+                <li><b>Admin:</b> a CMS and admin panel with reporting.</li>
+                <li><b>Payments:</b> multiple payment gateways.</li>
+              </ul>
+            </details>
+            <p class="stack">OpenCart, jQuery, MySQL</p>
+          </article>
+
         </div>
       </section>
       <section id="earlier">

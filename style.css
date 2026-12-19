@@ -25,7 +25,7 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
 h2{font-size:clamp(1.6rem,3.5vw,2.1rem);font-weight:700;margin-bottom:1.5rem}
 section{padding:3.5rem 0;border-top:1px solid var(--line)}
-p{margin:0 0 1rem;max-width:68ch}
+p{margin:0 0 1rem;}
 
 /* nav */
 nav{
