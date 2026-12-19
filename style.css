@@ -113,3 +113,11 @@ footer{padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.88rem;border-top:1p
 
 /* covers the phone status-bar area so content doesn't show through it */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+
+.nav-box{
+  display:inline-block;align-self:center;
+  color:var(--accent);text-decoration:none;
+  border:1.5px solid var(--accent);border-radius:6px;padding:.1rem .6rem;
+}
+.nav-box:hover{color:var(--accent-ink);background:var(--accent)}
+
