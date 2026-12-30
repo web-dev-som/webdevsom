@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Some Nath Kundu – Senior Full-Stack Contractor</title>
+    <meta name="claude:search" content="Personal portfolio website of a senior Python full-stack contractor. Visitors read a summary, skills, open-source projects, client and earlier project highlights, work history, and book an intro call or email. Light, structured layout with a pipeline diagram in the header. Similar to a developer resume site or consultant profile.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a class="brand" href="#top">Some Nath Kundu</a>
+        <a href="#skills">Skills</a>
+        <a href="#builds">Open source</a>
+        <a href="#projects">Projects</a>
+        <a href="#earlier">Earlier work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="./Resume_Some_Nath_Kundu_India.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </nav>
+      <header class="hero" id="top">
+        <h1>Some Nath Kundu</h1>
+        <p class="role">Senior Full-Stack Contractor (Python, Node.js, PHP)</p>
+        <p class="lede">Python is my home base, and I also ship production systems in Node.js and PHP, with Vue or React on the front end. I build event-driven microservices, ETL and local-LLM pipelines on Kafka, AWS and Docker, delivered as white-label solutions for agencies and product teams. 12+ years in, I own delivery from requirements to production and have led teams of up to 7.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://calendly.com/webdevsom/new-meeting" target="_blank" rel="noopener">Book a 15-minute intro call</a>
+          <a class="btn ghost" href="mailto:webdevsom@gmail.com">Email me</a>
+          <a class="btn ghost" href="#builds">See my open-source work</a>
+        </div>
+        <p class="avail">Available for contract, part-time and full-time roles. Remote worldwide, with flexible overlap for the Americas, EU/UK, Middle East and APAC.</p>
+      </header>
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div>
+            <h3>Languages</h3>
+            <p>Python (primary), JavaScript/TypeScript, SQL, PHP, Node, Go, English (production-ready)</p>
+          </div>
+          <div>
+            <h3>Backend and APIs</h3>
+            <p>FastAPI, Django, Flask, REST, SOAP, GraphQL, GRPC, WebSockets, microservices, Celery, Redis, Kafka, RabbitMQ</p>
+          </div>
+          <div>
+            <h3>Data engineering</h3>
+            <p>ETL/ELT, Airflow, AWS Glue, PySpark, Pandas, NumPy, Databricks, ELK, Playwright, BeautifulSoup</p>
+          </div>
+          <div>
+            <h3>Applied GenAI, LLM</h3>
+            <p>Self-hosted LLMs (Ollama, Qwen3), JSON-schema structured output, Pydantic validation, prompt design, batch pipelines, orchestration [Currently exploring multi-agent architectures and orchestration]</p>
+          </div>
+          <div>
+            <h3>Cloud and DevOps</h3>
+            <p>AWS (EC2, S3, RDS, Lambda, Glue, Step Functions, SQS, SNS, CloudFront, IAM), GCP, Firebase, Docker, Kubernetes, Jenkins, Nginx, Linux</p>
+          </div>
+          <div>
+            <h3>Databases</h3>
+            <p>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, CouchDB, S3/MinIO</p>
+          </div>
+          <div>
+            <h3>Search and monitoring</h3>
+            <p>Elasticsearch, Logstash, Kibana, D3.js dashboards, data-quality checks.</p>
+          </div>
+          <div>
+            <h3>Frontend</h3>
+            <p>React, Vue, TypeScript, HTML/CSS</p>
+          </div>
+          <div>
+            <h3>Domains</h3>
+            <p>ERP, CRM, SaaS, e-commerce, B2B marketplaces, IoT, pharma, Healthcare (HL7, DICOM, PACS), inventory, insurance, logistics</p>
+          </div>
+          <div>
+            <h3>PHP and Node and go ecosystems</h3>
+            <p>Laravel, Symfony, CodeIgniter, CakePHP, Zend, Laminas, Doctrine and Eloquent ORMs, Express, NestJS, Socket.IO, gin</p>
+          </div>
+          <div>
+            <h3>Integrations</h3>
+            <p>PayPal, Stripe, Braintree, Razorpay, WhatsApp Business API, Amplitude, Unbxd, USPS, courier and SMS gateways, social login</p>
+          </div>
+          <div>
+            <h3>Quality and practice</h3>
+            <p>pytest, PHPUnit, Behat, Selenium, TDD/BDD, SOLID, OWASP Top 10, Agile/Scrum, code review and CI/CD</p>
+          </div>
+        </div>
+      </section>
+      <section id="builds">
+        <h2>Open-source builds</h2>
+        <div class="builds">
+          <article class="build">
+            <h3>Lead management platform with a local LLM pipeline</h3>
+            <ul>
+              <li>Six-step Airflow pipeline (Playwright, MinIO, PostgreSQL, MongoDB) with a SKIP LOCKED queue for retry-safe scraping and deduplication.</li>
+              <li>Self-hosted Qwen3:4B on Ollama with Pydantic validation, cutting processing from 4–7 minutes to 15–45 seconds per job.</li>
+              <li>Resume-to-job skill scoring, invented-metric checks and a Django review UI with a rate-capped SMTP queue.</li>
+            </ul>
+            <div class="flow" role="img" aria-label="Pipeline diagram: unstructured web data goes through a retry-safe queue, a self-hosted LLM, and Pydantic validation to become structured records. Processing time dropped from 4 to 7 minutes to 15 to 45 seconds per job.">
+              <div class="flow-row" aria-hidden="true">
+                <div class="node">
+                  <b>Scrape</b>
+                  <span>Playwright, Airflow</span>
+                </div>
+                <div class="link"></div>
+                <div class="node">
+                  <b>Queue</b>
+                  <span>Postgres SKIP LOCKED</span>
+                </div>
+                <div class="link"></div>
+                <div class="node">
+                  <b>Extract</b>
+                  <span>Qwen3 via Ollama</span>
+                </div>
+                <div class="link"></div>
+                <div class="node">
+                  <b>Validate</b>
+                  <span>Pydantic JSON schema</span>
+                </div>
+                <div class="link"></div>
+                <div class="node out">
+                  <b>Record</b>
+                  <span>Clean, structured data</span>
+                </div>
+              </div>
+              <p class="flow-note">My lead-management proof of concept: <strong>15–45 s per job</strong>
+                <span>down from <s>4–7 min</s>, on a CPU-only, 6 GB self-hosted model. </span>
+              </p>
+            </div>
+            <a href="https://gitlab.com/series-2026-mid/v1_lead-management">View code on GitLab</a>
+          </article>
+
+          <article class="build">
+            <h3>Courier and logistics ERP: architecture proof of concept</h3>
+            <ul>
+              <li>Modeled the courier workflow (pickup, proof of delivery, hub routing, exceptions, returns, SLA states) as a documented modular monolith.</li>
+              <li>Designed PostGIS serviceability, rule-based rider assignment and a transactional-outbox to Kafka event model.</li>
+            </ul>
+            <p class="stack">Python, FastAPI, Django. In progress.</p>
+            <a href="https://gitlab.com/series-2026-mid/courier-erp">View code on GitLab</a>
+          </article>
+
+          <article class="build">
+            <h3>gRPC service-split reference build</h3>
+            <ul>
+              <li>A runnable demo of a Vue frontend calling a gRPC layer, which fronts a Python core service that pulls records from the database and returns JSON.</li>
+              <li>Shows the service-split pattern in miniature, with a clean boundary between UI, transport and core logic.</li>
+            </ul>
+            <p class="stack">Vue, gRPC, FastAPI, Python, SQLite</p>
+            <a href="https://gitlab.com/misc.system.design/grpc_fastapi_vue_sqlite">View code on GitLab</a>
+          </article>
+
+          <article class="build">
+            <h3>PySpark, Postgres and MinIO lab</h3>
+            <p>A Dockerized ETL lab (PySpark 3.5, PostgreSQL 16, MinIO, JupyterLab) for tuning large CSV-to-Postgres ingestion on the US Accidents dataset. A follow-up repo runs PySpark in a distributed environment.</p>
+            <a href="https://gitlab.com/series-2026-mid/pyspark-postgres-minio-lab/-/blob/master/src/us_accidents_etl.py">View the lab</a>
+            &nbsp;·&nbsp;
+            <a href="https://gitlab.com/series-2026-mid/pyspark-in-distributed-env">View the distributed version</a>
+          </article>
+        </div>
+
+        <p class="sub">More repositories are in my GitLab groups:
+          <a href="https://gitlab.com/series-2026-mid">series-2026-mid</a>,
+          <a href="https://gitlab.com/job-portal-micro-service">job-portal-micro-service</a>,
+          <a href="https://gitlab.com/misc.system.design">misc &amp; system-design</a> (reference demos and experiments), and
+          <a href="https://gitlab.com/webdevsom">my GitLab profile</a>.</p>
+      </section>
+
+
+      <section id="projects">
+        <h2>Client project highlights</h2>
+        <div class="proj">
+          <article>
+            <h3>E-commerce platform modernization</h3>
+            <p>Backend lead on an incremental CakePHP-to-Vue migration, splitting the monolith into a Laravel admin plus Node and Python services linked by gRPC, built to scale for Black Friday-level traffic.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Role:</b> backend-focused engineer and team lead (3 of a 15-person team), working under the architect, with occasional Vue/UI work.</li>
+                <li><b>Architecture:</b> Laravel admin, Node and Python services, and core Python workers linked by gRPC, with Kafka order events, Celery/Airflow jobs and Redis caching.</li>
+                <li><b>Scale:</b> PostgreSQL read replicas and PgBouncer pooling so nodes could scale out.</li>
+                <li><b>Ingestion:</b> five vendor paths (portal import, webhooks, Kafka topics, API pulls, DB sync) for products, categories, pricing and inventory.</li>
+                <li><b>Integrations:</b> multi-gateway payments, Unbxd and other third-party analytics for behavior logs, personalized home-feed generation and Twilio email notifications.</li>
+              </ul>
+            </details>
+            <p class="stack">Vue.js, Laravel, NestJS, Python, gRPC, Kafka, Celery, Airflow, Redis, PostgreSQL + PgBouncer, S3</p>
+          </article>
+
+          <article>
+            <h3>Healthcare ERP and data platform</h3>
+            <p>Django SaaS ERP with FastAPI services, Kafka events and Glue/PySpark ETL, plus HL7 sync of patient, appointment and clinical data.</p>
+            <p class="stack">Django, FastAPI, Kafka, AWS Glue, PySpark, PostgreSQL, MongoDB</p>
+          </article>
+
+          <article>
+            <h3>Medical imaging (PACS) platform</h3>
+            <p>A healthcare imaging subsystem for automated ingestion, storage, retrieval and management of DICOM scans (MRI, CT, ultrasound, radiology), with HL7 patient sync and compliance-grade security.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Imaging services:</b> image processing, resolution optimization, resizing, metadata extraction and visualization enhancements to make diagnostic images easier to access.</li>
+                <li><b>Integration:</b> PACS storage integration and HL7-based patient synchronization between healthcare applications.</li>
+                <li><b>Security:</b> encryption, access controls, audit logging and role-based permissions to meet healthcare security standards.</li>
+                <li><b>Clinician interface:</b> image viewing, annotations, case notes and historical study retrieval.</li>
+                <li><b>Collaboration:</b> worked closely with radiology teams and healthcare clients to streamline imaging workflows.</li>
+              </ul>
+            </details>
+            <p class="stack">Django, DICOM, HL7, OpenCV, PostgreSQL, MongoDB, S3</p>
+          </article>
+
+          <article>
+            <h3>Healthcare professional network</h3>
+            <p>A multi-tenant, LinkedIn-style SaaS and practice-management platform for doctors, clinics, providers and patients. I architected it, led the team and worked directly with the client through to production releases.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Core features:</b> role-based access control, diagnosis workflows, appointment management and admin portals.</li>
+                <li><b>Networking:</b> social feeds, connection management, messaging, notifications and community engagement.</li>
+                <li><b>Real time:</b> live chat and real-time communication, plus asynchronous jobs for notifications, workflow automation and healthcare data synchronization.</li>
+                <li><b>Multi-tenancy:</b> tenant isolation, subscription management and scalable deployment of many organizations from one shared codebase.</li>
+                <li><b>Leadership:</b> solution architecture, code reviews, requirement gathering, planning and release management.</li>
+              </ul>
+            </details>
+            <p class="stack">FastAPI, Vue.js 3, Redis, Celery, Kafka, Docker, AWS</p>
+          </article>
+
+          <article>
+            <h3>ISOMETRICES: quality management SaaS</h3>
+            <p>A document-based CAPA and quality-management SaaS aligned with ISO 9000/20000, with configurable multi-level approvals, full audit trails and an ETL-to-dashboard pipeline. I led the team and handled client communication.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Workflows:</b> issue management, corrections, corrective and preventive actions (CAPA), root-cause analysis and change management, with configurable approval chains (analyzer, reviewer, performer, manager, approver) and automated task creation, assignment, escalation and tracking.</li>
+                <li><b>Document control:</b> versioning, review, approval, publishing and change control, with complete audit trails and compliance records.</li>
+                <li><b>Methods and modules:</b> Root Cause Analysis, 4W-1H, benefit analysis, risk assessment, internal and external audits, risk management, employee logbooks, fit-test validation and compliance monitoring.</li>
+                <li><b>Reporting:</b> interactive dashboards, graphical reports, task calendars, workflow analytics and progress tracking, backed by large-scale background processing.</li>
+                <li><b>Data pipeline:</b> ETL of CSV/XML/JSON files with Glue, Lambda and S3 feeding Kibana dashboards, plus D3.js visualizations in the onboarding app.</li>
+                <li><b>Engineering:</b> standard-library APIs in Django and Flask microservices, and scripted product-demo environments.</li>
+              </ul>
+            </details>
+            <p class="stack">Django, Flask, PostgreSQL, Redis, AWS Glue, Lambda, ELK, D3.js</p>
+          </article>
+
+          <article>
+            <h3>Pharmacy inventory system</h3>
+            <p>A high-volume inventory platform for online medicine delivery and retail pharmacy, covering batch-wise stock, expiry monitoring and multi-location operations. I contributed to a legacy production system through enhancement, maintenance and performance work.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Inventory lifecycle:</b> medicine master data, batch-wise stock tracking, stock transfers, purchase and sales reconciliation, supplier management and inventory audits.</li>
+                <li><b>Expiry and replenishment:</b> expiry monitoring, stock allocation, order-fulfillment support and replenishment planning across operational locations.</li>
+                <li><b>APIs and automation:</b> REST APIs consumed by mobile apps, plus scheduled jobs for inventory synchronization, reporting and stock maintenance.</li>
+                <li><b>Production work:</b> bug fixing, database optimization and performance improvements on a high-volume live system.</li>
+              </ul>
+            </details>
+            <p class="stack">PHP, CodeIgniter, MySQL, socket.io, REST APIs</p>
+          </article>
+
+          <article>
+            <h3>Job portal</h3>
+            <p>A scalable job portal with advanced Boolean search, recruiter and candidate portals, a resume builder and subscriptions. I led architecture, client communication, full-stack development and production support.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Search:</b> Boolean job and candidate search with exact-phrase matching, AND/OR operators and nested conditions.</li>
+                <li><b>Product features:</b> dynamic resume builder, recruiter and candidate portals, blogging, reporting and subscription management.</li>
+                <li><b>Automation:</b> newsletters and email alerts through Celery background workers and scheduled jobs, plus scraping and ETL in Python.</li>
+                <li><b>Architecture:</b> a PHP Laminas backend with a GraphQL API and a Vue frontend, supported by Python services for scraping, ETL and background work.</li>
+                <li><b>Delivery:</b> third-party integrations, Docker-based deployment and ongoing production support.</li>
+              </ul>
+            </details>
+            <p class="stack">PHP Laminas, Python, Celery, GraphQL, Vue, Docker</p>
+          </article>
+
+          <article>
+            <h3>Wildlife species identification</h3>
+            <p>OpenCV image matching to identify individual animals, with location tracking, role-based access and nearby alerts.</p>
+            <p class="stack">Django, OpenCV, NumPy, PostgreSQL</p>
+          </article>
+
+          <article>
+            <h3>Food ordering platform</h3>
+            <p>The backend messaging layer of a food ordering and delivery platform, handling order lifecycle events, customer notifications and live driver tracking at high order volume.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Event-driven messaging:</b> AWS SQS and Lambda services for order status updates, customer notifications and operational alerts across the whole ordering process.</li>
+                <li><b>Live tracking:</b> backend services behind map-based driver tracking and delivery monitoring, using socket.io for real-time location updates and status synchronization.</li>
+                <li><b>Scale:</b> background processing and messaging workflows built to support high-volume order operations.</li>
+                <li><b>Delivery:</b> Node.js and Express services backed by MySQL.</li>
+              </ul>
+            </details>
+            <p class="stack">Node.js, Express, MySQL, socket.io, AWS, ELK</p>
+          </article>
+
+          <article>
+            <h3>Pilgrimage planning platform</h3>
+            <p>Registration, trip planning and booking with an admin portal, mobile APIs, live updates and WhatsApp alerts.</p>
+            <p class="stack">Laravel/Laminas, GraphQL, PostgreSQL, Celery, AWS, Docker</p>
+          </article>
+
+          <article>
+            <h3>IoT and game APIs</h3>
+            <p>Node.js backends for Android apps and IoT devices, with live game leaderboards updated in real time and an admin portal to manage the platform.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>APIs:</b> REST APIs in Node.js and Express serving Android clients and IoT devices.</li>
+                <li><b>Real time:</b> live leaderboards and status updates pushed to clients over socket.io.</li>
+                <li><b>Data:</b> MySQL for persistent records, with Redis for fast-changing state.</li>
+                <li><b>Admin:</b> an admin portal for managing the platform.</li>
+              </ul>
+            </details>
+            <p class="stack">Node.js, Express, socket.io, MySQL, Redis</p>
+          </article>
+
+          <article>
+            <h3>E-commerce and inventory platform</h3>
+            <p>An end-to-end online store and inventory system for a premium footwear retailer, covering catalog, search, offers, vendors and multi-branch stock. I led system design, database architecture and client communication, and supported it in production.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Storefront:</b> responsive customer-facing pages with product browsing, attribute-based filtering and product zoom.</li>
+                <li><b>Catalog and offers:</b> product catalog management, advanced search and promotional offers.</li>
+                <li><b>Inventory:</b> vendor and supplier management, stock control, purchase and sales tracking, and branch-wise inventory synchronization.</li>
+                <li><b>Admin and CMS:</b> dashboards with role-based access, analytics, audit logs, workflow automation and business reporting.</li>
+                <li><b>Performance:</b> database design and tuning for responsiveness and operational efficiency.</li>
+                <li><b>More CodeIgniter stores:</b> I also built two further online stores on this framework.</li>
+              </ul>
+            </details>
+            <p class="stack">CodeIgniter, Doctrine, AngularJS, AWS S3/EC2/RDS/SQS/SNS</p>
+          </article>
+
+          <article>
+            <h3>B2B marketplace for industrial goods and chemicals</h3>
+            <p>A multi-vendor B2B marketplace selling industrial goods and chemicals, with a seller portal and a content-managed admin covering catalog search, promotions, courier tracking and customer messaging.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Catalog:</b> categories, sub-categories, brands and manufacturers, products and similar-product suggestions, with attribute-based search filters.</li>
+                <li><b>Promotions:</b> offers, discounts and coupons.</li>
+                <li><b>Seller portal:</b> a dedicated portal for B2B sellers to manage their listings.</li>
+                <li><b>Operations:</b> courier integration for tracking and delivery, SMS gateway integration, reporting and activity logs.</li>
+                <li><b>Content and engagement:</b> inline blog editing, menu management, newsletters, an admin mail inbox with replies and direct posting to Facebook.</li>
+              </ul>
+            </details>
+            <p class="stack">Laravel, AngularJS, MySQL</p>
+          </article>
+
+          <article>
+            <h3>Fitness products store with facility portal</h3>
+            <p>An e-commerce store for gym and fitness products, extended with a facility portal and an admin panel for reporting and payments.</p>
+            <details>
+              <summary>Show details</summary>
+              <ul>
+                <li><b>Catalog:</b> categories, sub-categories and an advanced attribute-search filter.</li>
+                <li><b>Facility portal:</b> a separate area for gym and facility partners.</li>
+                <li><b>Admin:</b> a CMS and admin panel with reporting.</li>
+                <li><b>Payments:</b> multiple payment gateways.</li>
+              </ul>
+            </details>
+            <p class="stack">OpenCart, jQuery, MySQL</p>
+          </article>
+
+        </div>
+      </section>
+      <section id="earlier">
+        <h2>Earlier work</h2>
+        <p class="sub">Older engagements, summarized.</p>
+        <div class="proj">
+          <article>
+            <h3>HR and project management tools</h3>
+            <p>An HR suite with attendance, leave, payroll, issue tracking and QA re-checks, plus a project tool with task clocks, internal and outsourced resource assignment, deadline calendars and role-based permissions. I built the backend and APIs.</p>
+            <p class="stack">Laravel, Vue, AngularJS, MySQL, AWS EC2/S3</p>
+          </article>
+          <article>
+            <h3>Packers and movers marketplace</h3>
+            <p>Distance-based pricing, provider listings and admin panels, PayPal Express Checkout, reviews, discounts and coupons.</p>
+            <p class="stack">Node.js, Express, AngularJS, MySQL</p>
+          </article>
+          <article>
+            <h3>CMS and e-commerce sites</h3>
+            <p>Stores and content sites with inline blog editing, attribute-based search, a B2B seller portal, courier tracking, SMS gateways, multi-language support and several payment gateways.</p>
+            <p class="stack">Laravel, OpenCart, AngularJS, MySQL</p>
+            <a href="https://gitlab.com/velcomblower/velcomblower_v1">View code on GitLab</a>
+          </article>
+          <article>
+            <h3>Mobile game backends</h3>
+            <p>REST APIs and admin panels for Memorytrix (a word-puzzle game on Android and iOS), Quizambo (a Unity quiz game) and Haj Sathi, with leaderboards and CloudFront-delivered assets.</p>
+            <p class="stack">CodeIgniter, GraphQL, AWS EC2/S3/CloudFront, MySQL</p>
+          </article>
+          <article>
+            <h3>Game leaderboard and rule-engine platform</h3>
+            <p>A super-admin platform for multiple game vendors, with several MySQL databases and a custom game rule engine. Also built mission, task and leaderboard gamification for fundraising campaigns.</p>
+            <p class="stack">Python, Django, MySQL, Jenkins CI/CD, S3</p>
+          </article>
+          <article>
+            <h3>Social and inventory apps</h3>
+            <p>A social engagement site with likes, follows and shares, a college inventory system, a fan-zone order and payment app, and an offline sales and vendor-stock system.</p>
+            <p class="stack">Core PHP, Node.js, Laravel, MySQL</p>
+          </article>
+        </div>
+      </section>
+      <section id="experience">
+        <h2>Experience</h2>
+        <ol class="tl">
+          <li>
+            <h3>Senior Software Engineer, KairosTech</h3>
+            <span class="when">Jun 2024 – Oct 2026 · Large US telecom client</span>
+            <ul>
+              <li>Refactored a legacy ERP into a modular, secure codebase and introduced event-driven messaging and background processing.</li>
+              <li>Automated data-quality checks, monitoring and cross-database synchronization.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Senior Software Engineer, F5WebSolutions</h3>
+            <span class="when">Mar 2023 – Jun 2024</span>
+            <ul>
+              <li>Technical lead on 5+ pharma and e-commerce engagements, owning presales, solution architecture and DevOps.</li>
+              <li>Managed cloud infrastructure, deployments and team deliverables from requirements to production release.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Senior Software Engineer, TalentPlace</h3>
+            <span class="when">Feb 2021 – Mar 2023 · Healthcare client</span>
+            <ul>
+              <li>Built large-scale data pipelines and real-time streams for clinical data exchange across healthcare systems.</li>
+              <li>Designed APIs, reporting modules and KPI dashboards, and built full-stack platform modules.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Senior Web Developer, ExperienceFlow</h3>
+            <span class="when">Apr 2020 – Feb 2021</span>
+            <ul>
+              <li>Built C-level executive dashboards on enterprise ERP data with real-time feeds for live business reporting.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Web Developer, DreamzTech</h3>
+            <span class="when">Mar 2019 – Apr 2020</span>
+            <ul>
+              <li>Developed an IoT-based real-time vehicle tracking platform.</li>
+              <li>Led a team of 7 engineers, delivering backend features and sprint goals on time.</li>
+            </ul>
+          </li>
+          <li class="early">
+            <h3>Earlier roles</h3>
+            <span class="when">2012 – 2019</span>
+            <ul>
+              <li>Capital Numbers (2017 – 2019): PHP and Node.js : game and IoT APIs.</li>
+              <li>Adequate Solutions (2015 – 2017): PHP and Django: ERP, inventory, CMS apps.</li>
+              <li>LinkCon Tech (2014 – 2015): PHP: ERP, pharma inventory, CMS.</li>
+              <li>worked as Faculty cum Lab Assistant in Sikkim Manipal University Franchise of Branch Saltlake-Sev-5 during (2012 - 2014)</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+      <section id="education">
+        <h2>Education and certification</h2>
+        <div class="edu">
+          <div>
+            <b>PGDCA, Computer Application</b>
+            <span>IGNOU, 2012–2014 (distance education)</span>
+          </div>
+          <div>
+            <b>BCA, Computer Application</b>
+            <span>WBUT, 2007–2011</span>
+          </div>
+          <div>
+            <b>RHCE, Linux Systems Engineering</b>
+            <span>Red Hat, 2010</span>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <h2>Let’s build something reliable.</h2>
+        <p>I’m open to remote contract, part-time and full-time work. Based in Kolkata and Bangalore (IST, UTC+5:30), with flexible hours across time zones.</p>
+        <div class="links">
+          <a href="https://calendly.com/webdevsom/new-meeting" target="_blank" rel="noopener">Book a 15-minute intro call</a>
+          <a href="mailto:webdevsom@gmail.com">webdevsom@gmail.com</a>
+          <a href="tel:+919163508629">+91 91635 08629</a>
+          <a href="https://www.linkedin.com/in/webdevsom/">LinkedIn</a>
+          <a href="https://gitlab.com/webdevsom">GitLab</a>
+          <a class="nav-box" href="./Resume_Some_Nath_Kundu_India.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </section>
+      <footer>© 2026 Some Nath Kundu</footer>
+    </div>
+  </body>
+</html>

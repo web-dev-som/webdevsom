@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
   </head>
   <body>
     <div class="wrap">
@@ -20,9 +21,10 @@
         <a href="#earlier">Earlier work</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
-        <a class="nav-resume" href="./Global_Contractor_Some_Nath_Kundu.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a class="nav-resume" href="./Resume_Some_Nath_Kundu_India.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </nav>
       <header class="hero" id="top">
+        <div class="hero-text">
         <h1>Some Nath Kundu</h1>
         <p class="role">Senior Full-Stack Contractor (Python, Node.js, PHP)</p>
         <p class="lede">Python is my home base, and I also ship production systems in Node.js and PHP, with Vue or React on the front end. I build event-driven microservices, ETL and local-LLM pipelines on Kafka, AWS and Docker, delivered as white-label solutions for agencies and product teams. 12+ years in, I own delivery from requirements to production and have led teams of up to 7.</p>
@@ -32,13 +34,113 @@
           <a class="btn ghost" href="#builds">See my open-source work</a>
         </div>
         <p class="avail">Available for contract, part-time and full-time roles. Remote worldwide, with flexible overlap for the Americas, EU/UK, Middle East and APAC.</p>
+        </div>
+        <img class="avatar" src="profile.jpg" width="340" height="340" alt="Portrait of Some Nath Kundu" decoding="async">
       </header>
+
+      <section id="about">
+        <h2>About me</h2>
+        <p class="about-teaser">Fourteen years in, I still like understanding the whole system, not just my corner of it. I started in a university computer lab, drifted into PHP CRUD apps, and somehow ended up designing data pipelines. Here’s the longer version of how that happened.</p>
+
+        <details class="about-more">
+            <summary><span class="more-closed">More about me</span><span class="more-open">Show less</span></summary>
+            <div class="about-body">
+            <p>I’m Some. Fourteen years of work: two of them teaching, twelve in software. I count both, because explaining code to students turned out to be good practice for explaining trade-offs to clients.</p>
+
+            <h3>How I got here</h3>
+            <ol class="tl chapters">
+                <li>
+                    <h3>Lab assistant and teacher</h3><span class="when">About 2 years, from 2012</span>
+                    <p>I helped students debug code they didn’t understand and explained the same idea five different ways until one landed. Nothing shows you what you don’t really know like teaching it.</p>
+                </li>
+                <li>
+                    <h3>PHP CRUDs and CMS</h3><span class="when">About 1 year</span>
+                    <p>My first real software job: forms, tables, admin panels and content sites. Not glamorous, but databases, validation and “what will users do to this?” all start here.</p>
+                    <ul>
+                    <li><b>Content sites:</b> editors needed to run a site without a developer, so I built admin panels with inline blog editing, categories, newsletters and subscriptions, plus affiliate-link and advert management.</li>
+                    <li><b>Small shops:</b> my first taste of e-commerce, with products, coupons and a back office to manage them.</li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>Full-stack with PHP, Node, Angular and Vue</h3><span class="when">About 4 years</span>
+                    <p>Bigger products: APIs behind web and mobile apps, real-time features, and the first time I led small teams and talked to clients directly.</p>
+                    <ul>
+                    <li><b>E-commerce and B2B marketplaces:</b> a footwear retailer whose stock had to match across branches, a B2B marketplace for industrial goods and chemicals, and a fitness-products store. I designed branch-wise inventory sync, seller portals and attribute-based search.</li>
+                    <li><b>Pharmacy and inventory:</b> stock that expires and moves between stores. I built batch-wise tracking, expiry monitoring and scheduled sync jobs for a high-volume medicine delivery and retail system.</li>
+                    <li><b>Marketplaces and travel:</b> a packers-and-movers marketplace with distance-based pricing and PayPal checkout, and a pilgrimage-planning platform for a Dubai and Saudi Arabia client, with live updates and WhatsApp alerts.</li>
+                    <li><b>Business tools:</b> an HR suite (attendance, leave, payroll, issue tracking) and a project-management tool with task clocks. I built the backend and the APIs.</li>
+                    <li><b>Games and IoT:</b> backends for word-puzzle and quiz games, a leaderboard platform that served several game vendors with a custom rule engine, and Node.js APIs for Android and IoT devices.</li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>Python, data engineering and full-stack</h3><span class="when">About 7 years</span>
+                    <p>I moved to Python and the data side: pipelines, event-driven services and the plumbing between systems. I also took on more ownership: design, presales, cloud and releases.</p>
+                    <ul>
+                    <li><b>Healthcare:</b> systems that all speak different formats and must keep patient data safe. I worked on an ERP and data platform, a medical-imaging (PACS) system and a professional network for doctors, using HL7 sync, DICOM storage, encryption, audit logs and role-based access.</li>
+                    <li><b>Quality and compliance:</b> ISO-aligned process management where you have to prove who approved what and when. I built multi-level approval workflows, audit trails and ETL feeding dashboards.</li>
+                    <li><b>Wildlife conservation:</b> “is this tiger one we’ve seen before?” I built image matching to tell individual animals apart, with sighting locations and alerts when animals came near settlements.</li>
+                    <li><b>E-commerce at scale:</b> a monolith that had to survive Black Friday-level traffic. I migrated it in stages and added order events, caching, read replicas and connection pooling, and built five ways to ingest vendor catalogues.</li>
+                    <li><b>Hiring:</b> a job portal where search had to understand AND/OR, exact phrases and nested conditions, plus automated email alerts.</li>
+                    <li><b>Food delivery and IoT:</b> order status and driver location had to update live. I built the event-driven messaging layer for a food-delivery platform, and led 7 engineers on a real-time vehicle-tracking platform.</li>
+                    <li><b>Enterprise and telecom:</b> a legacy ERP for a large US telecom client that needed to become modular and secure. I refactored it, introduced event-driven messaging and automated data-quality checks, and earlier built executive dashboards on live ERP data.</li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>Now</h3><span class="when">Currently</span>
+                    <p>Exploring AI/ML and LLMs and security, with React or Vue up front. Backends in FastAPI, Flask, DRF or Django. Docker, Terraform, AWS, Azure and Databricks underneath.</p>
+                    <ul>
+                    <li><b>Local LLMs:</b> model output is slow and messy, so I built a self-hosted pipeline with schema-validated JSON and checks for invented metrics. It cut a job from 4–7 minutes to 15–45 seconds.</li>
+                    <li><b>Logistics:</b> a courier system has to track pickup, proof of delivery, hub routing, exceptions, returns and SLA states. I’m designing it as a documented modular monolith, with rule-based rider assignment and reliable event publishing.</li>
+                    <li><b>Data engineering:</b> a PySpark lab for finding out why big CSV-to-database loads are slow.</li>
+                    </ul>
+                </li>
+                </ol>
+
+                <h3>How I tend to solve problems</h3>
+                <p>I try not to guess. If something is slow, I time it before I touch anything. A side project of mine used to take several minutes per job, and after a few rounds of measuring it.</p>
+                <p>I build things to make it easy to see what happened. In a quality system I worked on, you could always check who approved what, and when.</p>
+                <p>Last thing: I check answers before I trust them, including ones from AI. Some of my tests exist just to catch numbers a model made up.</p>
+
+            <h3>Where I’m most useful</h3>
+            <p>Small teams, under ten developers, where one person ends up wearing several hats: individual contributor on Monday, system design on Tuesday, a presales call on Wednesday, and the cloud and deployment setup by Friday. I can build things that scale. I’m also fine saying “you don’t need that yet” when that’s the honest answer.</p>
+
+            <h3>Where this is going</h3>
+            <p>The goal is simple: be the engineer a small company calls when it has an idea and no architect yet, and needs someone to take it from sketch to running in production without hiring five people. If that sounds like where you are, <a href="https://calendly.com/webdevsom/new-meeting" target="_blank" rel="noopener">a 15-minute call</a> is a good place to start.</p>
+
+            <div class="skills-statistics">
+                <h3>Years with each, roughly</h3>
+                <p class="years-label">Tech</p>
+                <ul class="years">
+                    <li><span class="yl">Python</span><span class="bar" style="--y:8" aria-hidden="true"></span><span class="yv">8 yrs</span></li>
+                    <li><span class="yl">PHP</span><span class="bar" style="--y:7" aria-hidden="true"></span><span class="yv">7 yrs</span></li>
+                    <li><span class="yl">Node.js</span><span class="bar" style="--y:3" aria-hidden="true"></span><span class="yv">3 yrs</span></li>
+                    <li><span class="yl">Angular</span><span class="bar" style="--y:5" aria-hidden="true"></span><span class="yv">5 yrs</span></li>
+                    <li><span class="yl">Vue</span><span class="bar" style="--y:2" aria-hidden="true"></span><span class="yv">2 yrs</span></li>
+                    <li><span class="yl">React</span><span class="bar" style="--y:1.5" aria-hidden="true"></span><span class="yv">&lt;2 yrs</span></li>
+                    <li><span class="yl">JavaScript</span><span class="bar" style="--y:9" aria-hidden="true"></span><span class="yv">9 yrs</span></li>
+                    <li><span class="yl">SQL</span><span class="bar" style="--y:12" aria-hidden="true"></span><span class="yv">12 yrs</span></li>
+                    <li><span class="yl">NoSQL</span><span class="bar" style="--y:7" aria-hidden="true"></span><span class="yv">7 yrs</span></li>
+                    <li><span class="yl">Docker</span><span class="bar" style="--y:5" aria-hidden="true"></span><span class="yv">5 yrs</span></li>
+                    <li><span class="yl">Git</span><span class="bar" style="--y:9" aria-hidden="true"></span><span class="yv">9 yrs</span></li>
+                    <li><span class="yl">AWS</span><span class="bar" style="--y:9" aria-hidden="true"></span><span class="yv">9 yrs</span></li>
+                </ul>
+                <p class="years-label">Working with people</p>
+                <ul class="years">
+                    <li><span class="yl">Client communication as a lead</span><span class="bar" style="--y:8" aria-hidden="true"></span><span class="yv">8+ yrs</span><small>Gathering requirements, planning and running releases directly with clients, usually as the technical lead.</small></li>
+                    <li><span class="yl">System design and prototyping</span><span class="bar" style="--y:5" aria-hidden="true"></span><span class="yv">5+ yrs</span><small>Turning ideas into prototypes and MVPs, designing the architecture and handling presales, mostly in freelance and contract work.</small></li>
+                </ul>
+            </div>
+            <p class="years-note">Rounded to the nearest year, and some of it overlaps.</p>
+            </div>
+        </details>
+      </section>
+
       <section id="skills">
         <h2>Skills</h2>
         <div class="skills">
           <div>
             <h3>Languages</h3>
-            <p>Python (primary), JavaScript/TypeScript, SQL, PHP, Node, Go, English (production-ready)</p>
+            <p>Python (Primary), JavaScript/TypeScript, SQL, PHP(also Primary), Node, Go, English (production-ready)</p>
           </div>
           <div>
             <h3>Backend and APIs</h3>
@@ -481,7 +583,7 @@
           <a href="tel:+919163508629">+91 91635 08629</a>
           <a href="https://www.linkedin.com/in/webdevsom/">LinkedIn</a>
           <a href="https://gitlab.com/webdevsom">GitLab</a>
-          <a class="nav-box" href="./Global_Contractor_Some_Nath_Kundu.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+          <a class="nav-box" href="./Resume_Some_Nath_Kundu_India.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         </div>
       </section>
       <footer>© 2026 Some Nath Kundu</footer>
