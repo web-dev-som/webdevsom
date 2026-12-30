@@ -134,3 +134,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   .hero{grid-template-columns:1fr}
   .avatar{order:-1;width:120px;height:120px}
 }
+
+nav .brand{display:inline-flex;align-items:center;gap:.6rem}
+.brand-logo{display:block;width:28px;height:28px}
